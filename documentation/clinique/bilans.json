@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "statut": "propositions_a_valider",
+  "bilans": [
+    {
+      "id": "hypothese-1",
+      "region": "epaule",
+      "nom": "Tendinopathie de la coiffe des rotateurs",
+      "tests": [
+        "epaule.elevation",
+        "epaule.hawkins",
+        "epaule.neer",
+        "epaule.bear-hug",
+        "epaule.er-lag",
+        "epaule.ir-lag",
+        "epaule.re-r1",
+        "epaule.scapular-assistance"
+      ],
+      "modules_regionaux": [
+        "ARTIC_Épaule.json"
+      ],
+      "scores_existants": [
+        "SCORE_SPADI.json",
+        "SCORE_Constant.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-2",
+      "region": "epaule",
+      "nom": "Instabilité gléno-humérale",
+      "tests": [
+        "epaule.apprehension-ant",
+        "epaule.relocation",
+        "epaule.sulcus",
+        "epaule.apprehension-post",
+        "epaule.jerk"
+      ],
+      "modules_regionaux": [
+        "ARTIC_Épaule.json"
+      ],
+      "scores_existants": [
+        "SCORE_QuickDASH.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-3",
+      "region": "epaule",
+      "nom": "Douleur acromio-claviculaire",
+      "tests": [
+        "epaule.cross-body",
+        "epaule.palpation-ac"
+      ],
+      "modules_regionaux": [
+        "ARTIC_Épaule.json"
+      ],
+      "scores_existants": [
+        "SCORE_QuickDASH.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-4",
+      "region": "epaule",
+      "nom": "Origine cervicale à explorer",
+      "tests": [
+        "epaule.arm-squeeze",
+        "epaule.ulnt-median"
+      ],
+      "modules_regionaux": [
+        "ARTIC_Épaule.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-5",
+      "region": "coude",
+      "nom": "Épicondylalgie latérale",
+      "tests": [
+        "coude.cozen",
+        "coude.mill",
+        "coude.maudsley",
+        "coude.ulnt-radial"
+      ],
+      "modules_regionaux": [
+        "COUDE__examen_du_coude.json"
+      ],
+      "scores_existants": [
+        "SCORE_QuickDASH.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-6",
+      "region": "coude",
+      "nom": "Épicondylalgie médiale",
+      "tests": [
+        "coude.cozen-inverse",
+        "coude.valgus",
+        "coude.ulnt-ulnaire"
+      ],
+      "modules_regionaux": [
+        "COUDE__examen_du_coude.json"
+      ],
+      "scores_existants": [
+        "SCORE_QuickDASH.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-7",
+      "region": "coude",
+      "nom": "Atteinte ligamentaire du coude",
+      "tests": [
+        "coude.varus",
+        "coude.valgus",
+        "coude.moving-valgus"
+      ],
+      "modules_regionaux": [
+        "COUDE__examen_du_coude.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-8",
+      "region": "coude",
+      "nom": "Atteinte du tendon distal du biceps",
+      "tests": [
+        "coude.hook",
+        "coude.supination",
+        "coude.biceps-excentrique"
+      ],
+      "modules_regionaux": [
+        "COUDE__examen_du_coude.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-9",
+      "region": "poignet",
+      "nom": "Instabilité scapho-lunaire",
+      "tests": [
+        "poignet.watson",
+        "poignet.tiroir-ant",
+        "poignet.tiroir-post"
+      ],
+      "modules_regionaux": [
+        "POIGNET__examen_du_poignet.json"
+      ],
+      "scores_existants": [
+        "SCORE_QuickDASH.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-10",
+      "region": "poignet",
+      "nom": "Ténosynovite de De Quervain",
+      "tests": [
+        "poignet.finkelstein"
+      ],
+      "modules_regionaux": [
+        "POIGNET__examen_du_poignet.json"
+      ],
+      "scores_existants": [
+        "SCORE_QuickDASH.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-11",
+      "region": "cheville",
+      "nom": "Entorse latérale de la cheville",
+      "tests": [
+        "cheville.raldt",
+        "cheville.talar-tilt",
+        "cheville.palpation",
+        "cheville.flexions"
+      ],
+      "modules_regionaux": [
+        "CHEVILLE__mobilités.json"
+      ],
+      "scores_existants": [
+        "SCORE_Kaikkonen.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-12",
+      "region": "cheville",
+      "nom": "Entorse de la syndesmose",
+      "tests": [
+        "cheville.kleiger",
+        "cheville.fibular-translation",
+        "cheville.tiroir-transversal",
+        "cheville.squeeze"
+      ],
+      "modules_regionaux": [
+        "CHEVILLE__mobilités.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-13",
+      "region": "cheville",
+      "nom": "Conflit de cheville",
+      "tests": [
+        "cheville.grinding",
+        "cheville.impaction",
+        "cheville.lfpi-excentrique",
+        "cheville.molloy"
+      ],
+      "modules_regionaux": [
+        "CHEVILLE__mobilités.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-14",
+      "region": "cheville",
+      "nom": "Atteinte sous-talienne / Chopart",
+      "tests": [
+        "cheville.sous-talienne-varus-valgus",
+        "cheville.sous-talienne-cisaillement",
+        "cheville.mediotarse",
+        "cheville.neutral-heel"
+      ],
+      "modules_regionaux": [
+        "CHEVILLE__mobilités.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-15",
+      "region": "genou",
+      "nom": "Lésion du ligament croisé antérieur (LCA)",
+      "tests": [
+        "genou.lachman",
+        "genou.tiroir",
+        "genou.lelli",
+        "genou.glacon",
+        "genou.flexion-extension"
+      ],
+      "modules_regionaux": [
+        "GENOU__examen_du_genou.json"
+      ],
+      "scores_existants": [
+        "SCORE_Lysholm.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-16",
+      "region": "genou",
+      "nom": "Lésion méniscale",
+      "tests": [
+        "genou.oudard",
+        "genou.apley",
+        "genou.judet-genety",
+        "genou.thessaly",
+        "genou.glacon"
+      ],
+      "modules_regionaux": [
+        "GENOU__examen_du_genou.json"
+      ],
+      "scores_existants": [
+        "SCORE_Lysholm.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-17",
+      "region": "genou",
+      "nom": "Syndrome fémoro-patellaire",
+      "tests": [
+        "genou.engagement",
+        "genou.squat",
+        "genou.smillie"
+      ],
+      "modules_regionaux": [
+        "GENOU__examen_du_genou.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-18",
+      "region": "genou",
+      "nom": "Lésion ligament collatéral",
+      "tests": [
+        "genou.laxite-frontale"
+      ],
+      "modules_regionaux": [
+        "GENOU__examen_du_genou.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-19",
+      "region": "genou",
+      "nom": "Syndrome de la bandelette ilio-tibiale",
+      "tests": [
+        "genou.renne",
+        "genou.squat"
+      ],
+      "modules_regionaux": [
+        "GENOU__examen_du_genou.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-20",
+      "region": "genou",
+      "nom": "Syndrome de plica",
+      "tests": [
+        "genou.hughston"
+      ],
+      "modules_regionaux": [
+        "GENOU__examen_du_genou.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-21",
+      "region": "hanche",
+      "nom": "Conflit fémoro-acétabulaire",
+      "tests": [
+        "hanche.log-roll",
+        "hanche.faddir",
+        "hanche.faddir-lordose",
+        "hanche.faddir-compression",
+        "hanche.third",
+        "hanche.faber"
+      ],
+      "modules_regionaux": [
+        "HANCHE__examen_de_la_hanche.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-22",
+      "region": "hanche",
+      "nom": "Micro-instabilité de hanche",
+      "tests": [
+        "hanche.ab-heer",
+        "hanche.thomas",
+        "hanche.apprehension",
+        "hanche.faber"
+      ],
+      "modules_regionaux": [
+        "HANCHE__examen_de_la_hanche.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-23",
+      "region": "hanche",
+      "nom": "Syndrome douloureux du grand trochanter",
+      "tests": [
+        "hanche.ober",
+        "hanche.fader-r",
+        "hanche.faber"
+      ],
+      "modules_regionaux": [
+        "HANCHE__examen_de_la_hanche.json"
+      ],
+      "scores_existants": [],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    },
+    {
+      "id": "hypothese-24",
+      "region": "hanche",
+      "nom": "Coxarthrose",
+      "tests": [
+        "hanche.log-roll",
+        "hanche.faddir",
+        "hanche.faber"
+      ],
+      "modules_regionaux": [
+        "HANCHE__examen_de_la_hanche.json"
+      ],
+      "scores_existants": [
+        "SCORE_Harris.json",
+        "SCORE_WOMAC.json"
+      ],
+      "statut": "proposition_a_valider",
+      "origine": "Association éditoriale proposée, non un algorithme de diagnostic validé."
+    }
+  ]
+}

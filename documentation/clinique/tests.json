@@ -1,0 +1,1740 @@
+{
+  "version": 1,
+  "statut": "inventaire_preparatoire",
+  "tests": [
+    {
+      "id": "cheville.cisaillement",
+      "nom": "Cisaillement talocrural",
+      "region": "cheville",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "78"
+      },
+      "observation_a_documenter": "arrêt et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.fibular-translation",
+      "nom": "Fibular translation test",
+      "region": "cheville",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "80"
+      },
+      "observation_a_documenter": "mobilité et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.flexions",
+      "nom": "Flexion plantaire et dorsale",
+      "region": "cheville",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "73"
+      },
+      "observation_a_documenter": "amplitude et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.grinding",
+      "nom": "Grinding test de cheville",
+      "region": "cheville",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "83"
+      },
+      "observation_a_documenter": "douleur postérieure",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.impaction",
+      "nom": "Impaction de cheville",
+      "region": "cheville",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "84"
+      },
+      "observation_a_documenter": "douleur et localisation",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.kleiger",
+      "nom": "Kleiger (rotation externe)",
+      "region": "cheville",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "79"
+      },
+      "observation_a_documenter": "douleur syndesmotique",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.lfpi-excentrique",
+      "nom": "Test excentrique LFPI (sigle de la source)",
+      "region": "cheville",
+      "famille": "force",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "85"
+      },
+      "observation_a_documenter": "douleur à la contraction",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.liberte",
+      "nom": "Mobilité tissulaire et articulaire globale",
+      "region": "cheville",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "72"
+      },
+      "observation_a_documenter": "restriction de mobilité",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.mediotarse",
+      "nom": "Examen du médiotarse (Chopart)",
+      "region": "cheville",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "89"
+      },
+      "observation_a_documenter": "mobilité, arrêt et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.molloy",
+      "nom": "Molloy (conflit antérolatéral)",
+      "region": "cheville",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "86"
+      },
+      "observation_a_documenter": "douleur familière",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.neutral-heel",
+      "nom": "Neutral heel lateral push test",
+      "region": "cheville",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "90"
+      },
+      "observation_a_documenter": "arrêt et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.palpation",
+      "nom": "Palpation des structures de cheville et du pied",
+      "region": "cheville",
+      "famille": "palpation",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "91-92"
+      },
+      "observation_a_documenter": "douleur, chaleur, gonflement et localisation",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.raldt",
+      "nom": "Reverse anterolateral drawer test",
+      "region": "cheville",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "74-76"
+      },
+      "observation_a_documenter": "laxité, arrêt et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.sous-talienne-cisaillement",
+      "nom": "Cisaillement sous-talien en flexion dorsale",
+      "region": "cheville",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "88"
+      },
+      "observation_a_documenter": "arrêt et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.sous-talienne-varus-valgus",
+      "nom": "Varus-valgus sous-talien en flexion dorsale",
+      "region": "cheville",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "87"
+      },
+      "observation_a_documenter": "arrêt et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.squeeze",
+      "nom": "Squeeze test tibio-fibulaire",
+      "region": "cheville",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "82"
+      },
+      "observation_a_documenter": "douleur syndesmotique",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.talar-tilt",
+      "nom": "Talar tilt (varus et valgus)",
+      "region": "cheville",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "77"
+      },
+      "observation_a_documenter": "laxité, arrêt et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "cheville.tiroir-transversal",
+      "nom": "Tiroir talien transversal",
+      "region": "cheville",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "81"
+      },
+      "observation_a_documenter": "écartement et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.biceps-excentrique",
+      "nom": "Biceps : examen excentrique",
+      "region": "coude",
+      "famille": "force",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "5"
+      },
+      "observation_a_documenter": "douleur et force",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.biceps-extensibilite",
+      "nom": "Extensibilité du biceps",
+      "region": "coude",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "5"
+      },
+      "observation_a_documenter": "amplitude et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.cozen",
+      "nom": "Cozen",
+      "region": "coude",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "6"
+      },
+      "observation_a_documenter": "douleur latérale",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.cozen-inverse",
+      "nom": "Cozen inversé",
+      "region": "coude",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "11"
+      },
+      "observation_a_documenter": "douleur médiale",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.extension-conflit",
+      "nom": "Extension du coude (conflit)",
+      "region": "coude",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "5"
+      },
+      "observation_a_documenter": "amplitude et douleur postérieure",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.extension-resistee",
+      "nom": "Extension résistée du coude",
+      "region": "coude",
+      "famille": "force",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "16"
+      },
+      "observation_a_documenter": "douleur et force",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.flexion-conflit",
+      "nom": "Flexion du coude (conflit)",
+      "region": "coude",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "5"
+      },
+      "observation_a_documenter": "amplitude et douleur antérieure",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.hook",
+      "nom": "Hook test (crochet)",
+      "region": "coude",
+      "famille": "integrite",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "15"
+      },
+      "observation_a_documenter": "continuité du tendon distal du biceps",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.maudsley",
+      "nom": "Maudsley",
+      "region": "coude",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "8"
+      },
+      "observation_a_documenter": "douleur latérale",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.mill",
+      "nom": "Mill",
+      "region": "coude",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "7"
+      },
+      "observation_a_documenter": "douleur latérale",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.moving-valgus",
+      "nom": "Moving valgus stress test",
+      "region": "coude",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "14"
+      },
+      "observation_a_documenter": "douleur médiale",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.palpation-triceps",
+      "nom": "Palpation du tendon du triceps",
+      "region": "coude",
+      "famille": "palpation",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "5"
+      },
+      "observation_a_documenter": "défaut palpable et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.supination",
+      "nom": "Supination (examen du biceps)",
+      "region": "coude",
+      "famille": "force",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "5"
+      },
+      "observation_a_documenter": "force et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.triceps-excentrique",
+      "nom": "Triceps : examen excentrique",
+      "region": "coude",
+      "famille": "force",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "5"
+      },
+      "observation_a_documenter": "douleur et force",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.triceps-extensibilite",
+      "nom": "Extensibilité du triceps",
+      "region": "coude",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "5"
+      },
+      "observation_a_documenter": "amplitude et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.ulnt-radial",
+      "nom": "ULNT radial",
+      "region": "coude",
+      "famille": "neuro",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "10"
+      },
+      "observation_a_documenter": "symptômes et différenciation structurelle",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": "Numérotation divergente entre tableau et fiche ; identifier par nerf et protocole."
+    },
+    {
+      "id": "coude.ulnt-ulnaire",
+      "nom": "ULNT ulnaire",
+      "region": "coude",
+      "famille": "neuro",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "13"
+      },
+      "observation_a_documenter": "symptômes et différenciation structurelle",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": "Numérotation divergente entre tableau et fiche ; identifier par nerf et protocole."
+    },
+    {
+      "id": "coude.valgus",
+      "nom": "Contrainte en valgus du coude",
+      "region": "coude",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "12"
+      },
+      "observation_a_documenter": "douleur et laxité",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "coude.varus",
+      "nom": "Contrainte en varus du coude",
+      "region": "coude",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-COU",
+        "pages_pdf": "9"
+      },
+      "observation_a_documenter": "douleur, laxité, ressaut",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.apprehension-ant",
+      "nom": "Appréhension antérieure gléno-humérale",
+      "region": "epaule",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "28"
+      },
+      "observation_a_documenter": "appréhension et instabilité",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.apprehension-post",
+      "nom": "Appréhension postérieure gléno-humérale",
+      "region": "epaule",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "36"
+      },
+      "observation_a_documenter": "appréhension et instabilité",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.arm-squeeze",
+      "nom": "Arm squeeze test",
+      "region": "epaule",
+      "famille": "neuro",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "5"
+      },
+      "observation_a_documenter": "douleur comparative",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.bear-hug",
+      "nom": "Bear hug",
+      "region": "epaule",
+      "famille": "force",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "27"
+      },
+      "observation_a_documenter": "force et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.compression-rotation",
+      "nom": "Compression-rotation gléno-humérale",
+      "region": "epaule",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "29"
+      },
+      "observation_a_documenter": "douleur ou ressaut",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.cross-body",
+      "nom": "Cross-body adduction",
+      "region": "epaule",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "30"
+      },
+      "observation_a_documenter": "douleur acromio-claviculaire",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.elevation",
+      "nom": "Élévation active du bras",
+      "region": "epaule",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "7"
+      },
+      "observation_a_documenter": "amplitude, douleur, compensations",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.elevation-coiffe",
+      "nom": "Élévation avec activation de la coiffe",
+      "region": "epaule",
+      "famille": "modulation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "9"
+      },
+      "observation_a_documenter": "variation des symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.elevation-coiffe-post",
+      "nom": "Élévation avec activation de la coiffe postérieure",
+      "region": "epaule",
+      "famille": "modulation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "10"
+      },
+      "observation_a_documenter": "variation des symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.elevation-inhibition",
+      "nom": "Élévation avec inhibition de la coiffe",
+      "region": "epaule",
+      "famille": "modulation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "11"
+      },
+      "observation_a_documenter": "variation des symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.elevation-post-gh",
+      "nom": "Élévation avec postériorisation gléno-humérale",
+      "region": "epaule",
+      "famille": "modulation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "12"
+      },
+      "observation_a_documenter": "variation des symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.elevation-thorax",
+      "nom": "Élévation avec extension thoracique",
+      "region": "epaule",
+      "famille": "modulation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "8"
+      },
+      "observation_a_documenter": "variation des symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.er-lag",
+      "nom": "External rotation lag sign",
+      "region": "epaule",
+      "famille": "force",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "31"
+      },
+      "observation_a_documenter": "maintien de position",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.extension-thoracique",
+      "nom": "Mobilité en extension thoracique fonctionnelle",
+      "region": "epaule",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "15"
+      },
+      "observation_a_documenter": "amplitude et compensations",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.force-elevation",
+      "nom": "Force en élévation antérieure",
+      "region": "epaule",
+      "famille": "force",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "26"
+      },
+      "observation_a_documenter": "force isométrique comparative",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.gird",
+      "nom": "GIRD (rotation interne gléno-humérale)",
+      "region": "epaule",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "16"
+      },
+      "observation_a_documenter": "angle en degrés et différence entre côtés",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.hawkins",
+      "nom": "Hawkins-Kennedy",
+      "region": "epaule",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "19"
+      },
+      "observation_a_documenter": "douleur familière",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.ir-lag",
+      "nom": "Internal rotation lag sign",
+      "region": "epaule",
+      "famille": "force",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "32"
+      },
+      "observation_a_documenter": "maintien de position",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.jerk",
+      "nom": "Jerk test",
+      "region": "epaule",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "33"
+      },
+      "observation_a_documenter": "ressaut, douleur, appréhension",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.neer",
+      "nom": "Neer",
+      "region": "epaule",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "21"
+      },
+      "observation_a_documenter": "douleur familière",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.palpation-ac",
+      "nom": "Palpation acromio-claviculaire",
+      "region": "epaule",
+      "famille": "palpation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "40"
+      },
+      "observation_a_documenter": "douleur localisée",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.posterior-impingement",
+      "nom": "Posterior impingement test",
+      "region": "epaule",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "17"
+      },
+      "observation_a_documenter": "douleur familière",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.push-up-plus",
+      "nom": "Push-up plus",
+      "region": "epaule",
+      "famille": "fonction",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "18"
+      },
+      "observation_a_documenter": "répétitions et qualité du mouvement",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.re-r1",
+      "nom": "Force en rotation externe R1",
+      "region": "epaule",
+      "famille": "force",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "23"
+      },
+      "observation_a_documenter": "force isométrique comparative",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.re-r2",
+      "nom": "Force en rotation externe R2",
+      "region": "epaule",
+      "famille": "force",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "24"
+      },
+      "observation_a_documenter": "force isométrique comparative",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.re-r2-debout",
+      "nom": "Force en rotation externe R2 debout",
+      "region": "epaule",
+      "famille": "force",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "25"
+      },
+      "observation_a_documenter": "force isométrique comparative",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": "Titre et position décrite à contrôler."
+    },
+    {
+      "id": "epaule.relocation",
+      "nom": "Relocation test",
+      "region": "epaule",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "34"
+      },
+      "observation_a_documenter": "variation de l'appréhension",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.scapula",
+      "nom": "Mobilité scapulaire",
+      "region": "epaule",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "20"
+      },
+      "observation_a_documenter": "restriction et asymétrie",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.scapular-assistance",
+      "nom": "Scapular assistance test",
+      "region": "epaule",
+      "famille": "modulation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "14"
+      },
+      "observation_a_documenter": "variation des symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.scapular-retraction",
+      "nom": "Scapular retraction test",
+      "region": "epaule",
+      "famille": "modulation",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "13"
+      },
+      "observation_a_documenter": "variation des symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.sulcus",
+      "nom": "Signe du sulcus",
+      "region": "epaule",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "35"
+      },
+      "observation_a_documenter": "laxité et symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.trapeze-inferieur",
+      "nom": "Force du trapèze inférieur",
+      "region": "epaule",
+      "famille": "force",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "22"
+      },
+      "observation_a_documenter": "force isométrique comparative",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "epaule.ulnt-median",
+      "nom": "ULNT 1 (médian)",
+      "region": "epaule",
+      "famille": "neuro",
+      "source": {
+        "id": "KS-EPA",
+        "pages_pdf": "6"
+      },
+      "observation_a_documenter": "symptômes et différenciation structurelle",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.apley",
+      "nom": "Compression d'Apley",
+      "region": "genou",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "59"
+      },
+      "observation_a_documenter": "douleur à la compression et rotation",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.engagement",
+      "nom": "Engagement patellaire",
+      "region": "genou",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "62"
+      },
+      "observation_a_documenter": "douleur et angle d'apparition",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.flexion-extension",
+      "nom": "Mobilité en flexion-extension",
+      "region": "genou",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "53"
+      },
+      "observation_a_documenter": "amplitude, douleur, recurvatum",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.glacon",
+      "nom": "Choc patellaire (signe du glaçon)",
+      "region": "genou",
+      "famille": "palpation",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "52"
+      },
+      "observation_a_documenter": "épanchement",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.hughston",
+      "nom": "Hughston (plica)",
+      "region": "genou",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "66"
+      },
+      "observation_a_documenter": "douleur ou ressaut",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.judet-genety",
+      "nom": "Judet-Genety",
+      "region": "genou",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "60"
+      },
+      "observation_a_documenter": "douleur de l'interligne",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.lachman",
+      "nom": "Lachman",
+      "region": "genou",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "55"
+      },
+      "observation_a_documenter": "translation et qualité de l'arrêt",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.laxite-frontale",
+      "nom": "Laxité frontale en varus et valgus",
+      "region": "genou",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "54"
+      },
+      "observation_a_documenter": "laxité et douleur selon angle",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.lelli",
+      "nom": "Lelli (lever sign)",
+      "region": "genou",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "57"
+      },
+      "observation_a_documenter": "élévation du talon",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.oudard",
+      "nom": "Oudard (cri méniscal)",
+      "region": "genou",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "58"
+      },
+      "observation_a_documenter": "douleur de l'interligne",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.renne",
+      "nom": "Renne",
+      "region": "genou",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "65"
+      },
+      "observation_a_documenter": "douleur latérale familière",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.smillie",
+      "nom": "Smillie (appréhension patellaire)",
+      "region": "genou",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "63"
+      },
+      "observation_a_documenter": "appréhension et symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.squat",
+      "nom": "Accroupissement",
+      "region": "genou",
+      "famille": "fonction",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "64"
+      },
+      "observation_a_documenter": "douleur, angle et qualité",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.thessaly",
+      "nom": "Thessaly",
+      "region": "genou",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "61"
+      },
+      "observation_a_documenter": "douleur en charge et rotation",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "genou.tiroir",
+      "nom": "Tiroirs antérieur et postérieur du genou",
+      "region": "genou",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "56"
+      },
+      "observation_a_documenter": "translation, direction et arrêt",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.ab-heer",
+      "nom": "AB-HEER",
+      "region": "hanche",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "72"
+      },
+      "observation_a_documenter": "appréhension et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": "Position de départ divergente entre synthèse et fiche ; à contrôler."
+    },
+    {
+      "id": "hanche.apprehension",
+      "nom": "Appréhension antérieure de hanche",
+      "region": "hanche",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "74"
+      },
+      "observation_a_documenter": "appréhension et douleur",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.faber",
+      "nom": "FABER",
+      "region": "hanche",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "71"
+      },
+      "observation_a_documenter": "douleur, localisation et amplitude",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.faddir",
+      "nom": "FADDIR / FADIR",
+      "region": "hanche",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "67"
+      },
+      "observation_a_documenter": "douleur et amplitude",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.faddir-compression",
+      "nom": "FADDIR avec compression ou distraction",
+      "region": "hanche",
+      "famille": "modulation",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "69"
+      },
+      "observation_a_documenter": "variation selon contrainte",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.faddir-lordose",
+      "nom": "FADDIR avec modification lombaire",
+      "region": "hanche",
+      "famille": "modulation",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "68"
+      },
+      "observation_a_documenter": "variation des symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.fader-r",
+      "nom": "FADER-R",
+      "region": "hanche",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "76"
+      },
+      "observation_a_documenter": "douleur latérale",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.fulcrum",
+      "nom": "Fulcrum test",
+      "region": "hanche",
+      "famille": "triage",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "65"
+      },
+      "observation_a_documenter": "douleur ou appréhension",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": "Ne jamais utiliser seul pour exclure une fracture ; avis médical si suspicion."
+    },
+    {
+      "id": "hanche.log-roll",
+      "nom": "Log roll",
+      "region": "hanche",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "66"
+      },
+      "observation_a_documenter": "douleur et amplitude",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.ober",
+      "nom": "Ober",
+      "region": "hanche",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "75"
+      },
+      "observation_a_documenter": "amplitude et douleur latérale",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.pppt",
+      "nom": "Patellar pubic percussion test",
+      "region": "hanche",
+      "famille": "triage",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "64"
+      },
+      "observation_a_documenter": "asymétrie acoustique",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": "Ne jamais utiliser seul pour exclure une fracture ; avis médical si suspicion."
+    },
+    {
+      "id": "hanche.third",
+      "nom": "Third test",
+      "region": "hanche",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "70"
+      },
+      "observation_a_documenter": "douleur inguinale",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "hanche.thomas",
+      "nom": "Thomas",
+      "region": "hanche",
+      "famille": "mobilite",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "73"
+      },
+      "observation_a_documenter": "extension et symptômes",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "poignet.finkelstein",
+      "nom": "Finkelstein (variante à préciser)",
+      "region": "poignet",
+      "famille": "provocation",
+      "source": {
+        "id": "KS-POI",
+        "pages_pdf": "8"
+      },
+      "observation_a_documenter": "douleur radiale du poignet",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": "Vérifier la distinction avec Eichhoff avant publication d'un protocole."
+    },
+    {
+      "id": "poignet.tiroir-ant",
+      "nom": "Tiroir antérieur du carpe",
+      "region": "poignet",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-POI",
+        "pages_pdf": "6"
+      },
+      "observation_a_documenter": "laxité comparative",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "poignet.tiroir-post",
+      "nom": "Tiroir postérieur du carpe",
+      "region": "poignet",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-POI",
+        "pages_pdf": "6"
+      },
+      "observation_a_documenter": "laxité comparative",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    },
+    {
+      "id": "poignet.watson",
+      "nom": "Watson (scaphoid shift test)",
+      "region": "poignet",
+      "famille": "stabilite",
+      "source": {
+        "id": "KS-POI",
+        "pages_pdf": "7"
+      },
+      "observation_a_documenter": "douleur et ressaut",
+      "statut": "a_valider",
+      "bilateral": true,
+      "protocole": null,
+      "critere_positivite": null,
+      "preuves": [],
+      "notes": null
+    }
+  ]
+}
