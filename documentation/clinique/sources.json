@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "KS-EPA",
+      "title": "Kinesport — cahier Quick Skan, épaule",
+      "pages": 42,
+      "sections": "PDF p. 5–36, 37–40 ; le sommaire s'arrête au test 26, mais les fiches vont jusqu'au test 32."
+    },
+    {
+      "id": "KS-COU",
+      "title": "Kinesport — cahier Quick Skan, coude",
+      "pages": 18,
+      "sections": "PDF p. 5–16 ; tableau de synthèse et 11 fiches individuelles."
+    },
+    {
+      "id": "KS-POI",
+      "title": "Kinesport — cahier Quick Skan, poignet",
+      "pages": 10,
+      "sections": "PDF p. 5–8 ; deux directions de tiroir sur la même fiche."
+    },
+    {
+      "id": "KS-CHE",
+      "title": "Kinesport — Kinésithérapie cheville et pied",
+      "pages": 298,
+      "sections": "PDF p. 64–95 (triage et examen), 110–119 (suivi fonctionnel), 130 et 166 (compléments)."
+    },
+    {
+      "id": "KS-GEN",
+      "title": "Kinesport — Kinésithérapie du genou",
+      "pages": 383,
+      "sections": "PDF p. 48–76 (examen et références), chapitres LCA, ménisques, SFP, SBIT, LCM, plica, PLC."
+    },
+    {
+      "id": "KS-HAN",
+      "title": "Kinesport — Kinésithérapie de la hanche",
+      "pages": 190,
+      "sections": "PDF p. 54–76 (examen), chapitres FAI, micro-instabilité, GTPS."
+    }
+  ]
+}

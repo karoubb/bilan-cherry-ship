@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "statut": "repérage_non_exhaustif",
+  "outils": [
+    {
+      "id": "suivi-1",
+      "region": "cheville",
+      "nom": "Ottawa (règles cheville/pied)",
+      "type": "triage",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "65-69"
+      },
+      "mesure": "règle décisionnelle, pas un score",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-2",
+      "region": "cheville",
+      "nom": "Numeric Rating Scale (NRS)",
+      "type": "mesure",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "110"
+      },
+      "mesure": "intensité de douleur",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-3",
+      "region": "cheville",
+      "nom": "Figure of eight",
+      "type": "mesure",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "112"
+      },
+      "mesure": "périmètre en cm",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-4",
+      "region": "cheville",
+      "nom": "Lunge test en charge",
+      "type": "mesure",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "112"
+      },
+      "mesure": "distance ou angle, protocole à fixer",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-5",
+      "region": "cheville",
+      "nom": "Posterior talar glide",
+      "type": "mesure",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "113"
+      },
+      "mesure": "angle",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-6",
+      "region": "cheville",
+      "nom": "Dynamométrie",
+      "type": "mesure",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "114"
+      },
+      "mesure": "force et unité",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-7",
+      "region": "cheville",
+      "nom": "Équilibre statique (comptage des erreurs)",
+      "type": "fonction",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "114-115"
+      },
+      "mesure": "erreurs, conditions à spécifier",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-8",
+      "region": "cheville",
+      "nom": "SEBT trois directions",
+      "type": "fonction",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "116-117"
+      },
+      "mesure": "distances et longueur de membre",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-9",
+      "region": "cheville",
+      "nom": "Analyse de la marche",
+      "type": "fonction",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "118"
+      },
+      "mesure": "observations",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-10",
+      "region": "cheville",
+      "nom": "Tegner",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "118-119"
+      },
+      "mesure": "niveau d'activité",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-11",
+      "region": "cheville",
+      "nom": "FAAM",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "118-119"
+      },
+      "mesure": "PROM à documenter",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-12",
+      "region": "cheville",
+      "nom": "FADI",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "118-119"
+      },
+      "mesure": "PROM à documenter",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-13",
+      "region": "cheville",
+      "nom": "CAIT",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "130"
+      },
+      "mesure": "PROM à documenter",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-14",
+      "region": "cheville",
+      "nom": "Side hop test",
+      "type": "fonction",
+      "source": {
+        "id": "KS-CHE",
+        "pages_pdf": "166"
+      },
+      "mesure": "temps ou répétitions, protocole à fixer",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-15",
+      "region": "genou",
+      "nom": "IKDC",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "109"
+      },
+      "mesure": "PROM à documenter",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-16",
+      "region": "genou",
+      "nom": "KOOS",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "218"
+      },
+      "mesure": "PROM à documenter",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-17",
+      "region": "genou",
+      "nom": "ACL-RSI",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "130"
+      },
+      "mesure": "préparation psychologique au retour au sport",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-18",
+      "region": "genou",
+      "nom": "Tegner",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "193"
+      },
+      "mesure": "niveau d'activité",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-19",
+      "region": "genou",
+      "nom": "Hop test",
+      "type": "fonction",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "111"
+      },
+      "mesure": "performance et asymétrie",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-20",
+      "region": "genou",
+      "nom": "Single leg squat",
+      "type": "fonction",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "111"
+      },
+      "mesure": "qualité et symptômes",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-21",
+      "region": "genou",
+      "nom": "Step down",
+      "type": "fonction",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "220"
+      },
+      "mesure": "qualité et symptômes",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-22",
+      "region": "genou",
+      "nom": "Lysholm",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-GEN",
+        "pages_pdf": "367"
+      },
+      "mesure": "module existant SCORE_Lysholm.json",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-23",
+      "region": "hanche",
+      "nom": "iHOT",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "53-56"
+      },
+      "mesure": "version à préciser",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-24",
+      "region": "hanche",
+      "nom": "HOS",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "88"
+      },
+      "mesure": "sous-échelles à préciser",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-25",
+      "region": "hanche",
+      "nom": "Harris Hip Score",
+      "type": "questionnaire",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "88"
+      },
+      "mesure": "module existant SCORE_Harris.json",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-26",
+      "region": "hanche",
+      "nom": "Single leg squat",
+      "type": "fonction",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "56"
+      },
+      "mesure": "qualité et symptômes",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-27",
+      "region": "hanche",
+      "nom": "Step down",
+      "type": "fonction",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "56"
+      },
+      "mesure": "qualité et symptômes",
+      "statut": "a_valider"
+    },
+    {
+      "id": "suivi-28",
+      "region": "hanche",
+      "nom": "Single leg stance",
+      "type": "fonction",
+      "source": {
+        "id": "KS-HAN",
+        "pages_pdf": "152"
+      },
+      "mesure": "durée et symptômes",
+      "statut": "a_valider"
+    }
+  ]
+}
