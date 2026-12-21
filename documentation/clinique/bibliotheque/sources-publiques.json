@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "IWH-QD",
+      "titre": "Institute for Work & Health — instructions de cotation QuickDASH",
+      "url": "https://dash.iwh.on.ca/scoring-instructions",
+      "type": "manuel_officiel",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "GUMINA-2013",
+      "titre": "Gumina et al. 2013 — Arm Squeeze Test",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23604976/",
+      "type": "etude_diagnostique",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "POWDEN-2015",
+      "titre": "Powden, Hoch et Hoch 2015 — fiabilité et MDC du WBLT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25704110/",
+      "type": "revue_systematique",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "CAIT-2006",
+      "titre": "Hiller et al. 2006 — validation CAIT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16935061/",
+      "type": "validation",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "CAIT-2014",
+      "titre": "Wright et al. 2014 — recalibration CAIT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24814563/",
+      "type": "validation",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "CAIT-FR",
+      "titre": "Validation de la traduction française CAIT",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1268773119300657",
+      "type": "validation",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "KOOS-OFFICIEL",
+      "titre": "KOOS — FAQ et règles de cotation",
+      "url": "https://koos.nu/faq.html",
+      "type": "manuel_officiel",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "FAAM-2005",
+      "titre": "Martin et al. 2005 — validité FAAM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16309613/",
+      "type": "validation",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "FAAM-RMD",
+      "titre": "Shirley Ryan AbilityLab — FAAM",
+      "url": "https://www.sralab.org/rehabilitation-measures/foot-and-ankle-ability-measure",
+      "type": "synthese",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "FADI-RMD",
+      "titre": "Shirley Ryan AbilityLab — FADI",
+      "url": "https://www.sralab.org/rehabilitation-measures/foot-and-ankle-disability-index",
+      "type": "synthese",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "IKDC-AOSSM",
+      "titre": "AOSSM — ressources IKDC",
+      "url": "https://www.sportsmed.org/research/resources",
+      "type": "manuel_officiel",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "IKDC-RMD",
+      "titre": "Shirley Ryan AbilityLab — IKDC Subjective Knee Form",
+      "url": "https://www.sralab.org/rehabilitation-measures/international-knee-documentation-committee-subjective-knee-form",
+      "type": "synthese",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "ACLR-SHORT",
+      "titre": "Webster et Feller 2018 — version courte ACL-RSI",
+      "url": "https://journals.sagepub.com/doi/10.1177/2325967118763763",
+      "type": "validation",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "ACLR-RESP",
+      "titre": "ACL-RSI — responsiveness",
+      "url": "https://journals.sagepub.com/doi/10.1177/23259671211031240",
+      "type": "validation",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "IHOT-RMD",
+      "titre": "Shirley Ryan AbilityLab — iHOT",
+      "url": "https://www.sralab.org/rehabilitation-measures/international-hip-outcome-tool",
+      "type": "synthese",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "HOS-2006",
+      "titre": "Martin et al. 2006 — validité HOS",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17157729/",
+      "type": "validation",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "HOS-2015",
+      "titre": "Psychometric Evaluation of LE CAT, mHHS and HOS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4555528/",
+      "type": "validation",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "TEGNER",
+      "titre": "Tegner Activity Scale — physioinfo",
+      "url": "https://physioinfo.org/assess/additional-scales/tegner-activity-scale/",
+      "type": "synthese",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "TEGNER-APTA",
+      "titre": "APTA — Tegner Activity Scale",
+      "url": "https://www.apta.org/patient-care/evidence-based-practice-resources/test-measures/tegner-activity-scale",
+      "type": "synthese",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "SEBT-2012",
+      "titre": "Gribble et al. 2012 — revue SEBT",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3392165/",
+      "type": "revue_systematique",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "OTTAWA-NSW",
+      "titre": "Agency for Clinical Innovation — Ottawa ankle rules adult, décembre 2023",
+      "url": "https://aci.health.nsw.gov.au/ecat/appendices/ottawa-ankle-adult",
+      "type": "recommandation",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "ROAST-2019",
+      "titre": "International Ankle Consortium — consensus ROAST",
+      "url": "https://bjsm.bmj.com/content/52/20/1304",
+      "type": "consensus",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "CDC-ROM",
+      "titre": "CDC — Normal Joint Range of Motion Study (Soucie et al.)",
+      "url": "https://archive.cdc.gov/www_cdc_gov/ncbddd/jointrom/index.html",
+      "type": "population_reference",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "SOKAL-2022",
+      "titre": "Sokal et al. 2022 — performance diagnostique tests LCA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35150292/",
+      "type": "revue_systematique",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "ODRISCOLL-2005",
+      "titre": "O'Driscoll et al. 2005 — Moving valgus stress test",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15701609/",
+      "type": "etude_diagnostique",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    },
+    {
+      "id": "ALQUNAAEE-2012",
+      "titre": "Alqunaee et al. 2012 — tests de conflit sous-acromial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22289231/",
+      "type": "revue_systematique",
+      "consulte_le": "2026-12-22",
+      "statut": "source_consultee",
+      "droits": "vérifier conditions de réutilisation ; pas de reproduction de questionnaire"
+    }
+  ]
+}

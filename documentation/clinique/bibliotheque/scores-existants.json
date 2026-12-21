@@ -1,0 +1,907 @@
+{
+  "version": 1,
+  "scores": [
+    {
+      "id": "score.algoplus",
+      "nom": "Algoplus",
+      "module_existant": "modeles-a-importer/SCORE_Algoplus.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Algoplus.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.ashworth_modifie",
+      "nom": "Ashworth_modifie",
+      "module_existant": "modeles-a-importer/SCORE_Ashworth_modifie.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Ashworth_modifie.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.barthel",
+      "nom": "Barthel",
+      "module_existant": "modeles-a-importer/SCORE_Barthel.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Barthel.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.berg",
+      "nom": "Berg",
+      "module_existant": "modeles-a-importer/SCORE_Berg.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Berg.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.borg_cr10",
+      "nom": "Borg_CR10",
+      "module_existant": "modeles-a-importer/SCORE_Borg_CR10.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Borg_CR10.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.borg_rpe",
+      "nom": "Borg_RPE",
+      "module_existant": "modeles-a-importer/SCORE_Borg_RPE.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Borg_RPE.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.cast",
+      "nom": "CAST",
+      "module_existant": "modeles-a-importer/SCORE_CAST.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_CAST.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.cochin",
+      "nom": "Cochin",
+      "module_existant": "modeles-a-importer/SCORE_Cochin.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Cochin.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.constant",
+      "nom": "Constant",
+      "module_existant": "modeles-a-importer/SCORE_Constant.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Constant.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.contilife",
+      "nom": "Contilife",
+      "module_existant": "modeles-a-importer/SCORE_Contilife.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Contilife.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.dash",
+      "nom": "DASH",
+      "module_existant": "modeles-a-importer/SCORE_DASH.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_DASH.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.dn4",
+      "nom": "DN4",
+      "module_existant": "modeles-a-importer/SCORE_DN4.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_DN4.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.dallas",
+      "nom": "Dallas",
+      "module_existant": "modeles-a-importer/SCORE_Dallas.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Dallas.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.ditrovie",
+      "nom": "Ditrovie",
+      "module_existant": "modeles-a-importer/SCORE_Ditrovie.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Ditrovie.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.ditrovie_longue",
+      "nom": "Ditrovie_longue",
+      "module_existant": "modeles-a-importer/SCORE_Ditrovie_longue.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Ditrovie_longue.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.eifel",
+      "nom": "EIFEL",
+      "module_existant": "modeles-a-importer/SCORE_EIFEL.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_EIFEL.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.examenanalytiqueface",
+      "nom": "ExamenAnalytiqueFace",
+      "module_existant": "modeles-a-importer/SCORE_ExamenAnalytiqueFace.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_ExamenAnalytiqueFace.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.face_alcool",
+      "nom": "FACE_alcool",
+      "module_existant": "modeles-a-importer/SCORE_FACE_alcool.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_FACE_alcool.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.fagerstrom",
+      "nom": "Fagerstrom",
+      "module_existant": "modeles-a-importer/SCORE_Fagerstrom.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Fagerstrom.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.freyss",
+      "nom": "Freyss",
+      "module_existant": "modeles-a-importer/SCORE_Freyss.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Freyss.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.fuglmeyer_mi",
+      "nom": "FuglMeyer_MI",
+      "module_existant": "modeles-a-importer/SCORE_FuglMeyer_MI.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_FuglMeyer_MI.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.fuglmeyer_mi_douleur",
+      "nom": "FuglMeyer_MI_douleur",
+      "module_existant": "modeles-a-importer/SCORE_FuglMeyer_MI_douleur.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_FuglMeyer_MI_douleur.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.fuglmeyer_mi_mobilite_passive",
+      "nom": "FuglMeyer_MI_mobilite_passive",
+      "module_existant": "modeles-a-importer/SCORE_FuglMeyer_MI_mobilite_passive.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_FuglMeyer_MI_mobilite_passive.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.fuglmeyer_mi_sensibilite",
+      "nom": "FuglMeyer_MI_sensibilite",
+      "module_existant": "modeles-a-importer/SCORE_FuglMeyer_MI_sensibilite.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_FuglMeyer_MI_sensibilite.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.fuglmeyer_ms",
+      "nom": "FuglMeyer_MS",
+      "module_existant": "modeles-a-importer/SCORE_FuglMeyer_MS.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_FuglMeyer_MS.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.fuglmeyer_ms_douleur",
+      "nom": "FuglMeyer_MS_douleur",
+      "module_existant": "modeles-a-importer/SCORE_FuglMeyer_MS_douleur.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_FuglMeyer_MS_douleur.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.fuglmeyer_ms_mobilite_passive",
+      "nom": "FuglMeyer_MS_mobilite_passive",
+      "module_existant": "modeles-a-importer/SCORE_FuglMeyer_MS_mobilite_passive.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_FuglMeyer_MS_mobilite_passive.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.fuglmeyer_ms_sensibilite",
+      "nom": "FuglMeyer_MS_sensibilite",
+      "module_existant": "modeles-a-importer/SCORE_FuglMeyer_MS_sensibilite.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_FuglMeyer_MS_sensibilite.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.getupandgo",
+      "nom": "GetUpAndGo",
+      "module_existant": "modeles-a-importer/SCORE_GetUpAndGo.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_GetUpAndGo.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.glasgow",
+      "nom": "Glasgow",
+      "module_existant": "modeles-a-importer/SCORE_Glasgow.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Glasgow.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.hads",
+      "nom": "HADS",
+      "module_existant": "modeles-a-importer/SCORE_HADS.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_HADS.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.harris",
+      "nom": "Harris",
+      "module_existant": "modeles-a-importer/SCORE_Harris.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Harris.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.ifu",
+      "nom": "IFU",
+      "module_existant": "modeles-a-importer/SCORE_IFU.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_IFU.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.iiq7",
+      "nom": "IIQ7",
+      "module_existant": "modeles-a-importer/SCORE_IIQ7.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_IIQ7.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.jorgewexner",
+      "nom": "JorgeWexner",
+      "module_existant": "modeles-a-importer/SCORE_JorgeWexner.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_JorgeWexner.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.kaikkonen",
+      "nom": "Kaikkonen",
+      "module_existant": "modeles-a-importer/SCORE_Kaikkonen.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Kaikkonen.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.lequesne_genou",
+      "nom": "Lequesne_genou",
+      "module_existant": "modeles-a-importer/SCORE_Lequesne_genou.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Lequesne_genou.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.lysholm",
+      "nom": "Lysholm",
+      "module_existant": "modeles-a-importer/SCORE_Lysholm.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Lysholm.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.mhu",
+      "nom": "MHU",
+      "module_existant": "modeles-a-importer/SCORE_MHU.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_MHU.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.mmse",
+      "nom": "MMSE",
+      "module_existant": "modeles-a-importer/SCORE_MMSE.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_MMSE.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.marshall",
+      "nom": "Marshall",
+      "module_existant": "modeles-a-importer/SCORE_Marshall.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Marshall.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.oswestry",
+      "nom": "Oswestry",
+      "module_existant": "modeles-a-importer/SCORE_Oswestry.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Oswestry.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.portmann",
+      "nom": "Portmann",
+      "module_existant": "modeles-a-importer/SCORE_Portmann.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Portmann.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.quebec",
+      "nom": "Quebec",
+      "module_existant": "modeles-a-importer/SCORE_Quebec.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Quebec.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.quickdash",
+      "nom": "QuickDASH",
+      "module_existant": "modeles-a-importer/SCORE_QuickDASH.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_QuickDASH.json",
+        "adaptateur": "qd_1 à qd_11 = points 0–4 du module, pas la réponse brute 1–5"
+      },
+      "calcul": {
+        "op": "moyenne_transformee",
+        "prefixe": "qd_",
+        "n": 11,
+        "min_reponses": 10,
+        "min_item": 0,
+        "max_item": 4,
+        "facteur": 25,
+        "source": "IWH-QD",
+        "statut": "regle_documentee_a_valider",
+        "validation": "formule_verifiee_sur_manuel_moteur_historique_non_corrige"
+      },
+      "normes": [],
+      "interpretations": [
+        {
+          "type": "sens_score",
+          "source": "IWH-QD",
+          "description": "0 = incapacité minimale, 100 = incapacité maximale."
+        }
+      ],
+      "activation": false,
+      "sources_externes": [
+        "IWH-QD"
+      ]
+    },
+    {
+      "id": "score.riccigagnon",
+      "nom": "RicciGagnon",
+      "module_existant": "modeles-a-importer/SCORE_RicciGagnon.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_RicciGagnon.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.spadi",
+      "nom": "SPADI",
+      "module_existant": "modeles-a-importer/SCORE_SPADI.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_SPADI.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.tmm",
+      "nom": "TMM",
+      "module_existant": "modeles-a-importer/SCORE_TMM.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_TMM.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.tinetti",
+      "nom": "Tinetti",
+      "module_existant": "modeles-a-importer/SCORE_Tinetti.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Tinetti.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.udi6",
+      "nom": "UDI6",
+      "module_existant": "modeles-a-importer/SCORE_UDI6.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_UDI6.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.womac",
+      "nom": "WOMAC",
+      "module_existant": "modeles-a-importer/SCORE_WOMAC.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_WOMAC.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    },
+    {
+      "id": "score.wang",
+      "nom": "Wang",
+      "module_existant": "modeles-a-importer/SCORE_Wang.json",
+      "statut": "module_existant_non_audite",
+      "formulaire": {
+        "type": "reference_module",
+        "path": "modeles-a-importer/SCORE_Wang.json"
+      },
+      "calcul": {
+        "type": "moteur_existant",
+        "validation": "a_auditer"
+      },
+      "normes": [],
+      "interpretations": [],
+      "activation": false
+    }
+  ]
+}

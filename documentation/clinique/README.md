@@ -22,3 +22,6 @@ Les sections régionales principales ont été indexées, y compris les fiches s
 3. Rédiger un protocole indépendant, documenter population, contre-indications, critères et mesures ; faire relire par un kinésithérapeute.
 4. Valider les calculs (données manquantes, unités, latéralité, seuils et version).
 5. Générer les groupes KinéKlic seulement après validation, puis intégrer au catalogue et tester en navigateur.
+
+## Bibliothèque de tests unitaires (v1)
+Voir [bibliotheque/README.md](bibliotheque/README.md) : formulaires de saisie, calculs, normes, interprétations sourcées, registre des scores et templates. Cette couche est préparatoire et désactivée.

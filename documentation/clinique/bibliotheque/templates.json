@@ -1,0 +1,1168 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "hypothese-1",
+      "nom": "Tendinopathie de la coiffe des rotateurs",
+      "region": "epaule",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/ARTIC_Épaule.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "epaule.elevation",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.hawkins",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.neer",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.bear-hug",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.er-lag",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.ir-lag",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.re-r1",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.scapular-assistance",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.spadi",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "score.constant",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-2",
+      "nom": "Instabilité gléno-humérale",
+      "region": "epaule",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/ARTIC_Épaule.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "epaule.apprehension-ant",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.relocation",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.sulcus",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.apprehension-post",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.jerk",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.quickdash",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-3",
+      "nom": "Douleur acromio-claviculaire",
+      "region": "epaule",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/ARTIC_Épaule.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "epaule.cross-body",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.palpation-ac",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.quickdash",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-4",
+      "nom": "Origine cervicale à explorer",
+      "region": "epaule",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/ARTIC_Épaule.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "epaule.arm-squeeze",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "epaule.ulnt-median",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-5",
+      "nom": "Épicondylalgie latérale",
+      "region": "coude",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/COUDE__examen_du_coude.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "coude.cozen",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "coude.mill",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "coude.maudsley",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "coude.ulnt-radial",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.quickdash",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-6",
+      "nom": "Épicondylalgie médiale",
+      "region": "coude",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/COUDE__examen_du_coude.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "coude.cozen-inverse",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "coude.valgus",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "coude.ulnt-ulnaire",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.quickdash",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-7",
+      "nom": "Atteinte ligamentaire du coude",
+      "region": "coude",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/COUDE__examen_du_coude.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "coude.varus",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "coude.valgus",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "coude.moving-valgus",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-8",
+      "nom": "Atteinte du tendon distal du biceps",
+      "region": "coude",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/COUDE__examen_du_coude.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "coude.hook",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "coude.supination",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "coude.biceps-excentrique",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-9",
+      "nom": "Instabilité scapho-lunaire",
+      "region": "poignet",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/POIGNET__examen_du_poignet.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "poignet.watson",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "poignet.tiroir-ant",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "poignet.tiroir-post",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.quickdash",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-10",
+      "nom": "Ténosynovite de De Quervain",
+      "region": "poignet",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/POIGNET__examen_du_poignet.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "poignet.finkelstein",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.quickdash",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-11",
+      "nom": "Entorse latérale de la cheville",
+      "region": "cheville",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/CHEVILLE__mobilités.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "cheville.raldt",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.talar-tilt",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.palpation",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.flexions",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.kaikkonen",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-12",
+      "nom": "Entorse de la syndesmose",
+      "region": "cheville",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/CHEVILLE__mobilités.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "cheville.kleiger",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.fibular-translation",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.tiroir-transversal",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.squeeze",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-13",
+      "nom": "Conflit de cheville",
+      "region": "cheville",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/CHEVILLE__mobilités.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "cheville.grinding",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.impaction",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.lfpi-excentrique",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.molloy",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-14",
+      "nom": "Atteinte sous-talienne / Chopart",
+      "region": "cheville",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/CHEVILLE__mobilités.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "cheville.sous-talienne-varus-valgus",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.sous-talienne-cisaillement",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.mediotarse",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "cheville.neutral-heel",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-15",
+      "nom": "Lésion du ligament croisé antérieur (LCA)",
+      "region": "genou",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/GENOU__examen_du_genou.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "genou.lachman",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.tiroir",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.lelli",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.glacon",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.flexion-extension",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.lysholm",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-16",
+      "nom": "Lésion méniscale",
+      "region": "genou",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/GENOU__examen_du_genou.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "genou.oudard",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.apley",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.judet-genety",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.thessaly",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.glacon",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.lysholm",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-17",
+      "nom": "Syndrome fémoro-patellaire",
+      "region": "genou",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/GENOU__examen_du_genou.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "genou.engagement",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.squat",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.smillie",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-18",
+      "nom": "Lésion ligament collatéral",
+      "region": "genou",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/GENOU__examen_du_genou.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "genou.laxite-frontale",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-19",
+      "nom": "Syndrome de la bandelette ilio-tibiale",
+      "region": "genou",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/GENOU__examen_du_genou.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "genou.renne",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "genou.squat",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-20",
+      "nom": "Syndrome de plica",
+      "region": "genou",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/GENOU__examen_du_genou.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "genou.hughston",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-21",
+      "nom": "Conflit fémoro-acétabulaire",
+      "region": "hanche",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/HANCHE__examen_de_la_hanche.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "hanche.log-roll",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.faddir",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.faddir-lordose",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.faddir-compression",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.third",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.faber",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-22",
+      "nom": "Micro-instabilité de hanche",
+      "region": "hanche",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/HANCHE__examen_de_la_hanche.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "hanche.ab-heer",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.thomas",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.apprehension",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.faber",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-23",
+      "nom": "Syndrome douloureux du grand trochanter",
+      "region": "hanche",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/HANCHE__examen_de_la_hanche.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "hanche.ober",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.fader-r",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.faber",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": []
+        }
+      ],
+      "activation": false
+    },
+    {
+      "id": "hypothese-24",
+      "nom": "Coxarthrose",
+      "region": "hanche",
+      "version": 1,
+      "statut": "brouillon",
+      "sections": [
+        {
+          "id": "regional",
+          "type": "module_existant",
+          "references": [
+            "modeles-a-importer/HANCHE__examen_de_la_hanche.json"
+          ]
+        },
+        {
+          "id": "clinique",
+          "type": "tests",
+          "references": [
+            {
+              "id": "hanche.log-roll",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.faddir",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "hanche.faber",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        },
+        {
+          "id": "scores",
+          "type": "tests",
+          "references": [
+            {
+              "id": "score.harris",
+              "version": 1,
+              "optionnel": true
+            },
+            {
+              "id": "score.womac",
+              "version": 1,
+              "optionnel": true
+            }
+          ]
+        }
+      ],
+      "activation": false
+    }
+  ]
+}
